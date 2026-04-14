@@ -1,0 +1,89 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Fondo general */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Título ARRIBA (tu h1) */
+h1 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Contenedor del juego */
+#juego {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Número grande */
+#numero {
+  font-size: 70px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+  transition: transform 0.2s;
+}
+
+#numero:hover {
+  transform: scale(1.1);
+}
+
+/* Input */
+#respuesta {
+  padding: 12px;
+  width: 250px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Botón */
+#boton {
+  padding: 12px;
+  width: 250px;
+  border-radius: 10px;
+  border: none;
+  background: white;
+  color: #667eea;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#boton:hover {
+  background: #f1f1f1;
+}
+
+/* Mensaje */
+#mensaje {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Estados */
+.correcto {
+  color: #2ecc71;
+}
+
+.incorrecto {
+  color: #ff6b6b;
+}
